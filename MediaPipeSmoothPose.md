@@ -1,8 +1,5 @@
 # MediaPipeSmoothPose
 Skeleton Smoothing
-```html
-<script src="https://mediapipe.ecal-mid.ch/scripts/mediapipe-smooth-pose.js" type="module"></script>
-```
 ```javascript
 const smoother = new MediapipeSmoothPose()
 // or with parameters
