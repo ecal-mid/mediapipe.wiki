@@ -3,7 +3,8 @@
 ```html
 <link rel="stylesheet" href="https://www.unpkg.com/@ecal-mid/mediapipe@latest/umd/css/index.css"/>
 <script src="https://unpkg.com/@ecal-mid/mediapipe@latest"></script>
-<script src="YOUR_MAIN_SCRIPT_HERE.js" defer></script>
+<!-- your main script here, make sure to put defer on it -->
+<script src="./main.js" defer></script>
 ```
 ```javascript
 // classes are attached to the window
