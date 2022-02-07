@@ -1,8 +1,5 @@
 # Player
 Record and playback Mediapipe poses
-```html
-<script src="https://mediapipe.ecal-mid.ch/scripts/mediapipe-player.js" type="module"></script>
-```
 ```javascript
 let recorder = new MediaPipePlayer()
 ```
