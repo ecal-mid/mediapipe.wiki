@@ -17,6 +17,10 @@ Returns an `event.data` containing:
 - `skeleton` Smoothed skeleton with mediapipe keypoints
 - `skeletonNormalized` Smoothed skeleton with mediapipe normalized keypoints
 - `raw` Original mediapipe results
+```diff
+- Points are ranging from -1 to 1 in average, multiply them with the canvas dimensions to get a fullscale pose
+- Just make sure your canvas has the same ratio as your webcam stream!
+```
 
 ```javascript
 mediaPipe.addEventListener('pose', (event) => {
