@@ -24,6 +24,10 @@ import { MediaPipeClient, MediaPipePlayer, MediaPipeSmoothPose, Skeleton } from 
 # Docs
 The library includes these classes:
 ## [MediaPipeClient](wiki/MediaPipeClient)
+Receive poses from MediaPipe
 ## [MediaPipePlayer](wiki/MediaPipePlayer)
-## [MediaPipeSmoothPose](wiki/MediaPipeSmoothPose)
+Record and playback poses
+## [MediaPipeSmoothPose](wiki/MediaPipeSmoothPose) (recommended)
+Smoothen poses
 ## [Skeleton](wiki/Skeleton)
+Show points from poses
