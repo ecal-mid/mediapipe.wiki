@@ -1,9 +1,9 @@
 # MediaPipeSmoothPose
 Skeleton Smoothing
 ```javascript
-const smoother = new MediapipeSmoothPose()
+const smoother = new MediaPipeSmoothPose()
 // or with parameters
-const smoother = new MediapipeSmoothPose({
+const smoother = new MediaPipeSmoothPose({
   lerpAmount: 0.33, // range [0-1], 0 is slowest, used by lerp()
   dampAmount: 0.1, // range ~1-10 [0 is fastest], used by smoothDamp()
   dampMaxSpeed: Infinity // max speed, used by smoothDamp()
